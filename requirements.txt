@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+
+langgraph
+langchain-google-genai
+
+duckdb
+pandas
+pydantic
+fastmcp
+python-dotenv
+
+google-generativeai
+
+langchain_mcp_adapters
